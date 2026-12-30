@@ -1,0 +1,18 @@
+{
+  "trustedCount": "30+",
+  "trustedLabel": "Students & Professionals Trust Zyaan Edge",
+  "trustedSubtext": "Growing every batch",
+  "qotd": {
+    "date": "Dec 30, 2026",
+    "domain": "Domain 1 · IS Auditing",
+    "stem": "During the planning phase of a risk-based IT audit, what should an IS auditor do FIRST?",
+    "opts": [
+      "Test key automated controls in production.",
+      "Understand the organization’s business objectives and IT environment.",
+      "Draft the audit report template and preliminary findings.",
+      "Review prior year’s physical access logs."
+    ],
+    "ans": 1,
+    "reason": "Per ISACA’s risk-based audit methodology, understanding business objectives and the IT environment always comes first before identifying risks or testing controls."
+  }
+}
